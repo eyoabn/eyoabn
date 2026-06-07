@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi, I'm Eyoab 👋
 
-<!--
-**eyoabn/eyoabn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a software engineering student passionate about:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python Development
+* Machine Learning & AI
+* Flutter Mobile Development
+* Web Development
+* Backend APIs with FastAPI
+
+I'm continuously learning and building projects to improve my skills and gain real-world experience.
+
+## Current Focus
+
+* Advancing my Python skills
+* Learning Machine Learning and Deep Learning
+* Building portfolio projects
+* Exploring AI applications
+
+## Tech Stack
+
+### Languages
+
+* Python
+* JavaScript
+* HTML
+* CSS
+
+### Frameworks & Tools
+
+* FastAPI
+* Flutter
+* Git & GitHub
+* MongoDB
+
+## Projects
+
+* Portfolio Website
+* Course Management System
+* Machine Learning Experiments
+* Flutter Applications
+
+## Goals for 2026
+
+* Build professional AI projects
+* Contribute to open-source projects
+* Create a strong software engineering portfolio
+* Master Machine Learning fundamentals
+
+## Contact
+
+* GitHub: github.com/yourusername
+
+Thanks for visiting my profile!
