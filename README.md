@@ -51,6 +51,7 @@ I'm continuously learning and building projects to improve my skills and gain re
 
 ## Contact
 
-* GitHub: github.com/yourusername
+* GitHub: github.com/eyoabn
+  
 
 Thanks for visiting my profile!
